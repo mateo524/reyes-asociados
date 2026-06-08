@@ -1,4 +1,6 @@
 import type { MetadataRoute } from "next";
+
+export const dynamic = "force-static";
 import { blogPosts, practiceAreas } from "@/data";
 
 const BASE_URL = "https://reyesasociados.com.ar";
